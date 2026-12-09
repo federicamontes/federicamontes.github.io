@@ -37,8 +37,8 @@ L'esercizio può essere svolto sia in forma ricorsiva che usando la BFS. Motiva 
 sono allo stesso livello, e false altrimenti. La complessità ottimale è O(n) temporale, e O(h) spaziale, h altezza dell'albero. Risolvi l'esercizio utilizzando 
 un algoritmo che rispetti questa complessità.
 
-7*. Dato un albero binario avente n nodi e un intero k, restituisci tutti i nodi che si trovano a distanza k dalla radice (la radice è considerata a distanza 
-0 da se stessa). I nodi devono essere restituiti da sinistra a destra. Risolvi l'esercizio usando la visita ricorsiva.
+7*. Dato un albero binario avente n nodi e un intero k, stampa tutti i nodi che si trovano a distanza k dalla radice (la radice è considerata a distanza 
+0 da se stessa). I nodi devono essere stampati da sinistra a destra. Risolvi l'esercizio usando la visita ricorsiva.
 
 8. Dato un albero binario in cui ogni nodo memorizza un valore, restituisci la somma dei valori di tutti i suoi nodi foglia.
 
